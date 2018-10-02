@@ -6,7 +6,7 @@
 ##### [首页](/EDXFund/protocols.wiki/wiki)
 
 ##### 协议
-- [EDX Protocol](/EDXFund/protocols.wiki/wiki/protocol "基础协议")
+- [EDX Protocol](?file=protocol "基础协议")
 
 
 ##### 数据结构
