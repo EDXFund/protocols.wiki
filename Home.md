@@ -1,1 +1,1 @@
-Welcome to the protocols wiki!
+EDX Verification Protocols
