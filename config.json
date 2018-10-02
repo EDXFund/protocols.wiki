@@ -1,5 +1,5 @@
 {
     "name":"EDX Protocol",
-    "ver" : "1.0"
-
+    "ver" : "1.0",
+    "github-url":"https://github.com/EDXFund/protocols.wiki.git"
 }
