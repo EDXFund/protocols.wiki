@@ -1,5 +1,10 @@
-# Summary
-EDX is powered by 2-phased verification algorithm and designed to support up to 100K tps. 
-EDX chain is divided into two parts:
-1. Main chain
-2. Verification Shard Chains
+# EDX Protocol
+
+<br>
+
+![欢迎使用amWiki！](/EDXFund/protocols.wiki/wiki/images/amWiki-logo.png "欢迎使用amWiki！")  
+
+### 欢迎使用 amWiki 轻文库!
+—— **amWiki 致力于让大家可以更简单、更便捷的建设个人和团队文库！**  
+
+[ [amWiki 官网文档中心](https://amwiki.org/doc/) ]
